@@ -85,27 +85,6 @@ markdown_to_pdf(
 - Dependencies are installed automatically through pip: `reportlab`, `matplotlib`
 - Image paths in Markdown are resolved relative to the input Markdown file
 
-## Publish To PyPI With GitHub Actions (Trusted Publishing)
+---
 
-This repository includes a workflow at `.github/workflows/publish-pypi.yml` that publishes to PyPI using trusted publishing (OIDC), so no PyPI API token is needed in GitHub secrets.
-
-### One-time setup
-
-1. Push this repository to GitHub.
-2. In GitHub, create an environment named `pypi` for the repository.
-3. In PyPI, open your project settings and add a trusted publisher with:
-    - Owner: your GitHub user/org
-    - Repository: this repository name
-    - Workflow: `publish-pypi.yml`
-    - Environment: `pypi`
-
-### Release flow
-
-1. Bump version in `pyproject.toml` (for example from `0.1.0` to `0.1.1`).
-2. Commit and push.
-3. Create a GitHub Release (or publish a release from a tag).
-4. The workflow builds and uploads package files to PyPI automatically.
-
-### Manual trigger
-
-You can also run the same workflow manually from the Actions tab using `workflow_dispatch`.
+[GitHub Repo]('https://github.com/hoseinmrh/Markdown-to-PDF-Converter')
