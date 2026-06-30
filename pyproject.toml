@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "md-to-pdf-converter"
+version = "0.1.0"
+description = "Convert Markdown files to well-formatted PDF documents"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [
+  { name = "Hosein Mirhoseini" }
+]
+dependencies = [
+  "reportlab>=4.0.0",
+  "matplotlib>=3.7.0"
+]
+keywords = ["markdown", "pdf", "converter", "cli", "reportlab"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "License :: OSI Approved :: MIT License",
+  "Environment :: Console",
+  "Topic :: Text Processing :: Markup :: Markdown"
+]
+
+[project.scripts]
+md-to-pdf = "md_to_pdf:main"
+
+[tool.setuptools]
+py-modules = ["md_to_pdf"]
